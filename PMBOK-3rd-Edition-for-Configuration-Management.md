@@ -9,7 +9,7 @@ EIA/IEEE 649
 IEEE 1042-1987 (R1993)
 ISO 10007
 
-"1.5 Why Apply PCM?...to control configuration items for:
+"1.5 Why Apply PCM?...to control configuration items for:"
 Integrity
 Accountability
 Visibility
